@@ -146,11 +146,11 @@
   </a>
 
   <a href="https://github.com/m14r41/VulnScanner">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=m14r41&repo=PentestingChecklist&theme=tokyonight"/>
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=m14r41&repo=VulnScanner&theme=tokyonight"/>
   </a>
 
   <a href="https://github.com/m14r41/PentestingChecklist">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=m14r41&repo=PentestingChecklist&theme=tokyonight"/>
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=m14r41&repo=VulnScanner&theme=tokyonight"/>
   </a>
   
 </p>
