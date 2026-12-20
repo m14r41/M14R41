@@ -128,32 +128,33 @@
   <h1>Cyber Security Projects </h1>
 </div>
 
+
 <p align="center">
   <a href="https://github.com/m14r41/PentestingEverything">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=m14r41&repo=PentestingEverything&theme=tokyonight"/>
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=m14r41&amp;repo=PentestingEverything&amp;theme=tokyonight" />
   </a>
 
   <a href="https://github.com/m14r41/wordlistForger">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=m14r41&repo=wordlistForger&theme=tokyonight"/>
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=m14r41&amp;repo=wordlistForger&amp;theme=tokyonight" />
   </a>
 
   <a href="https://github.com/m14r41/scan4secrets">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=m14r41&repo=scan4secrets&theme=tokyonight"/>
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=m14r41&amp;repo=scan4secrets&amp;theme=tokyonight" />
   </a>
 
   <a href="https://github.com/m14r41/PentestingChecklist">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=m14r41&repo=PentestingChecklist&theme=tokyonight"/>
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=m14r41&amp;repo=PentestingChecklist&amp;theme=tokyonight" />
   </a>
 
-  <a href="https://github.com/m14r41/VulnScanner">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=m14r41&repo=VulnScanner&theme=tokyonight"/>
+  <a href="https://github.com/m14r41/MVWA">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=m14r41&amp;repo=MVWA&amp;theme=tokyonight" />
   </a>
 
-  <a href="https://github.com/m14r41/PentestingChecklist">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=m14r41&repo=VulnScanner&theme=tokyonight"/>
+  <a href="https://github.com/m14r41/m14r41-vulnerable-thick-client">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=m14r41&amp;repo=m14r41-vulnerable-thick-client&amp;theme=tokyonight" />
   </a>
-  
 </p>
+
 
 
 
